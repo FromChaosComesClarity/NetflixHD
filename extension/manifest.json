@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "NetflixHD",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Home closes NetflixHD and returns to the TV home screen.",
   "background": { "service_worker": "background.js" },
   "content_scripts": [
