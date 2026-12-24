@@ -64,7 +64,7 @@ OMATVLauncher, choose **Add app** and pick NetflixHD.
 ./install.sh --purge       # remove it and the profile
 ```
 
-Needs Chromium, Google Chrome or Brave, and Widevine having been used once in
+Needs Chromium, Google Chrome, Brave or Brave Origin, and Widevine having been used once in
 it (playing anything DRM-protected is enough). Without that, the first launch
 still works — it just waits for Chromium to fetch Widevine itself.
 

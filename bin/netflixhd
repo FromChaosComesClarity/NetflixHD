@@ -17,7 +17,7 @@ DATA="${XDG_DATA_HOME:-$HOME/.local/share}/netflixhd"
 PROFILE="$DATA/profile"
 
 browser=""
-for candidate in chromium google-chrome-stable google-chrome brave; do
+for candidate in chromium google-chrome-stable google-chrome brave brave-origin; do
   if command -v "$candidate" >/dev/null 2>&1; then browser="$candidate"; break; fi
 done
 if [[ -z $browser ]]; then
@@ -58,7 +58,7 @@ back_to_tv_home() {
 # Copied rather than linked: the component updater writes into this directory,
 # and two browsers updating one shared copy is a race nobody needs.
 if [[ ! -e "$PROFILE/WidevineCdm" ]]; then
-  for src in "$HOME/.config/chromium/WidevineCdm" "$HOME/.config/google-chrome/WidevineCdm" "$HOME/.config/BraveSoftware/Brave-Browser/WidevineCdm"; do
+  for src in "$HOME/.config/chromium/WidevineCdm" "$HOME/.config/google-chrome/WidevineCdm" "$HOME/.config/BraveSoftware/Brave-Browser/WidevineCdm" "$HOME/.config/BraveSoftware/Brave-Origin/WidevineCdm"; do
     if [[ -d $src ]]; then cp -r "$src" "$PROFILE/WidevineCdm"; break; fi
   done
 fi
